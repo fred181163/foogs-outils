@@ -2,16 +2,16 @@
 <updates>
     <update>
         <name>FOOGS Outils (Pack Complet)</name>
-        <description>Suite complete FOOGS Outils v5.0.8 (ASBL FOOGS - foogs.eu)</description>
+        <description>Suite complete FOOGS Outils v5.0.9 (ASBL FOOGS - foogs.eu)</description>
         <element>pkg_foogs_outils</element>
         <type>package</type>
         <client>site</client>
-        <version>5.0.8</version>
-        <infourl title="Notes de version">https://github.com/fred181163/foogs-outils/releases/tag/v5.0.8</infourl>
+        <version>5.0.9</version>
+        <infourl title="Notes de version">https://github.com/fred181163/foogs-outils/releases/tag/v5.0.9</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/fred181163/foogs-outils/releases/download/v5.0.8/pkg_foogs_outils_v5.0.8.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/fred181163/foogs-outils/releases/download/v5.0.9/pkg_foogs_outils_v5.0.9.zip</downloadurl>
         </downloads>
-        <sha256>325d80ecf89de56d8ad37e6ef827cd65422699e40a9d1d105e8c8398c20bbddc</sha256>
+        <sha256>f5827979fb68fa3ca0cc46ec80b204d6b39320b1dcdd2a7b5283ad6aeed8d7ef</sha256>
         <tags>
             <tag>stable</tag>
         </tags>
